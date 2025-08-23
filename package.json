@@ -1,0 +1,21 @@
+{
+  "name": "empower-moms",
+  "version": "1.0.0",
+  "description": "E-commerce website for financial freedom courses for women",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "e-commerce",
+    "courses",
+    "financial freedom",
+    "women empowerment"
+  ],
+  "author": "EmpowerMoms Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
